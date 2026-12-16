@@ -34,6 +34,7 @@ public class Ejemplo011 {
 
         int tamanio = arreglo1.length;
 
+        // El .length nos permite guardar el valor de elementos del arreglo.
         System.out.printf("%d\n", tamanio);
 
     }
