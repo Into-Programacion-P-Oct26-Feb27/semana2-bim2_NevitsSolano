@@ -34,6 +34,9 @@ public class Ejemplo042 {
 
         promedio = (double) suma / arreglo1.length;
 
+        /* La palabra (double) está indicando que el valor resultante será
+        decimal.
+         */
         acumulador = String.format("%sLa suma total es: %d\n",
                 acumulador, suma);
         acumulador = String.format("%sEl promedio es: %.2f\n",
